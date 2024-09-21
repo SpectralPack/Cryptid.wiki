@@ -22,4 +22,5 @@ If some features may cause too much balance or instability when applied to your 
 
 # Modifications to Cryptid
 These tables are created when the game is initialized and can be modified to add your own content.
+
 **Cryptid.memepack**: The list of keys of objects that can appear in Meme Packs.
