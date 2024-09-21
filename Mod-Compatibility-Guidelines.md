@@ -24,3 +24,7 @@ If some features may cause too much balance or instability when applied to your 
 These tables are created when the game is initialized and can be modified to add your own content.
 
 **Cryptid.memepack**: The list of keys of objects that can appear in Meme Packs.
+
+**Cryptid.aliases**: An index of aliases used by POINTER://. Keys are the aliases, and values are the original names or IDs of objects POINTER:// should generate.
+
+**Cryptid.food**: A list of food jokers that ://SPAGHETTI can generate.
