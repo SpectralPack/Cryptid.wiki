@@ -6,7 +6,15 @@ Cryptid requires **Talisman** in order to be used. However, large numbers create
 # Modifications to Objects
 ## Unredeeming Vouchers
 The spectral **Trade** requires having the ability to *unredeem* Vouchers. If you create a Voucher that uses a *redeem* function, add an *unredeem* function so Trade can properly reset the changes made by your Voucher.
-## Disable Features
+## Applying Editions
+Some editions also can call functions for you to customize their effects on your specific object:
+
+Glitched - `apply_glitched(self, card, func)`
+
+Oversaturated - `apply_oversat(self, card, func)`
+
+`func` is a function that takes a number as input and applies the edition's effect onto it.
+## Disabling Features
 If some features may cause too much balance or instability when applied to your object, there are ways to disable certain interactions. Set these values to *true* in your object in order to apply these effects:
 
 **no_doe**: This object will not appear in the shop with the Deck of Equilibrium or the Balanced Sleeve, and will not appear from consumable generators (Hammerspace, Doodle M, etc.).
