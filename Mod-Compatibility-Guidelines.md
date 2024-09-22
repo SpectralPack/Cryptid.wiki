@@ -28,6 +28,8 @@ If some features may cause too much balance or instability when applied to your 
 
 **no_dbl**: This object cannot become part of a Double-Sided card.
 
+**immune_to_chemach**: This Joker cannot have its values scaled infinitely by ://MULTIPLY, Gemini, Chemach (from Jen's Almanac), etc.
+
 # Modifications to Cryptid
 These tables are created when the game is initialized and can be modified to add your own content.
 
