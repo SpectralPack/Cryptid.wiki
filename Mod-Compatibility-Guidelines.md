@@ -30,6 +30,8 @@ If some features may cause too much balance or instability when applied to your 
 
 **immune_to_chemach**: This Joker cannot have its values scaled infinitely by ://MULTIPLY, Gemini, Chemach (from Jen's Almanac), etc.
 
+To apply these mid-run, set `G.GAME[feature_key][center_key]` to true (e.g. `G.GAME.no_doe.j_jolly`). Note that `G.GAME[feature_key]` is not created by default.
+
 # Modifications to Cryptid
 These tables are created when the game is initialized and can be modified to add your own content.
 
