@@ -94,3 +94,6 @@ These tables are created when the game is initialized and can be modified to add
 **Cryptid.Megavouchers**: A list of Tier 3 Vouchers; used by Golden Voucher Tag
 
 In the future, a lot of these will be changed to be automatically created via the content/thematic set system.
+
+# Talisman Compat
+Cryptid requires **Talisman** in order to be used. However, large numbers created by Talisman cannot be compared with regular numbers. To do this, you must modify any comparisons with variables related to scoring that Talisman uses large numbers for. For instance, change `G.GAME.chips >= G.GAME.blind.chips` to `to_big(G.GAME.chips) >= to_big(G.GAME.blind.chips)`.
