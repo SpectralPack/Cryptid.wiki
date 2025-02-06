@@ -1,4 +1,4 @@
-*Note: This page is for the version of Cryptid with gamesets, which is still in development!*
+*Note: This page is for the refactor branch of Cryptid, which is still in development!*
 
 # Adding Cross-Mod Content
 
@@ -81,6 +81,7 @@ If some features may cause too much balance or instability when applied to your 
 To apply these mid-run, set `G.GAME[feature_key][center_key]` to true (e.g. `G.GAME.no_doe.j_jolly`). Note that `G.GAME[feature_key]` is not created by default.
 
 # Modifications to Cryptid
+Note: Most of these are deprecated -- docs will be updated soon
 These tables are created when the game is initialized and can be modified to add your own content.
 
 **Cryptid.memepack**: The list of keys of objects that can appear in Meme Packs.
