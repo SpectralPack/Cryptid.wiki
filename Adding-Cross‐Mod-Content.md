@@ -81,20 +81,17 @@ If some features may cause too much balance or instability when applied to your 
 To apply these mid-run, set `G.GAME[feature_key][center_key]` to true (e.g. `G.GAME.no_doe.j_jolly`). Note that `G.GAME[feature_key]` is not created by default.
 
 # Modifications to Cryptid
-Note: Most of these are deprecated; docs will be updated soon
 These tables are created when the game is initialized and can be modified to add your own content.
-
-**Cryptid.memepack**: The list of keys of objects that can appear in Meme Packs.
 
 **Cryptid.aliases**: An index of aliases used by POINTER://. Keys are the aliases, and values are the original names or IDs of objects POINTER:// should generate.
 
-**Cryptid.food**: A list of food jokers that ://SPAGHETTI can generate.
+## Object Types
+Add `pools = {key = true}` to add content to these object pools.
 
-**Cryptid.M_jokers**: A list of M Jokers; used by Tredecim, Double M Tag, etc.
-
-**Cryptid.Megavouchers**: A list of Tier 3 Vouchers; used by Golden Voucher Tag
-
-In the future, a lot of these will be changed to be automatically created via the content/thematic set system.
+**Food**: Food Jokers
+**Meme**: Jokers that appear in Meme Packs
+**Tier3**: Tier 3 Vouchers
+**M**: M Jokers
 
 # Talisman Compat
 Cryptid requires **Talisman** in order to be used. However, large numbers created by Talisman cannot be compared with regular numbers. To do this, you must modify any comparisons with variables related to scoring that Talisman uses large numbers for. For instance, change `G.GAME.chips >= G.GAME.blind.chips` to `to_big(G.GAME.chips) >= to_big(G.GAME.blind.chips)`.
