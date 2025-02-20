@@ -89,8 +89,11 @@ These tables are created when the game is initialized and can be modified to add
 Add `pools = {key = true}` to add content to these object pools.
 
 **Food**: Food Jokers
+
 **Meme**: Jokers that appear in Meme Packs
+
 **Tier3**: Tier 3 Vouchers
+
 **M**: M Jokers
 
 # Talisman Compat
