@@ -98,3 +98,18 @@ Add `pools = {key = true}` to add content to these object pools.
 
 # Talisman Compat
 Cryptid requires **Talisman** in order to be used. However, large numbers created by Talisman cannot be compared with regular numbers. To do this, you must modify any comparisons with variables related to scoring that Talisman uses large numbers for. For instance, change `G.GAME.chips >= G.GAME.blind.chips` to `to_big(G.GAME.chips) >= to_big(G.GAME.blind.chips)`.
+
+# Compatibility with specific Jokers:
+**Digital Hallucinations**: Add the following to your pack definitions:
+```lua
+cry_digital_hallucinations = {
+  colour = HEX("14b341"), --The message color to be displayed
+  loc_key = "cry_plus_code", --Localization key for the message to be displayed
+  create = function() --The function that adds the card to your run (example here for Program Packs)
+    local ccard = create_card("Code", G.consumables, nil, nil, nil, nil, nil, "diha")
+    ccard:set_edition({ negative = true }, true)
+    ccard:add_to_deck()
+    G.consumeables:emplace(ccard)
+  end
+}
+```
