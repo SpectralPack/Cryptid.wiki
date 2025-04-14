@@ -84,6 +84,12 @@ To apply these mid-run, set `G.GAME[feature_key][center_key]` to true (e.g. `G.G
 These tables are created when the game is initialized and can be modified to add your own content.
 
 **Cryptid.aliases**: An index of aliases used by POINTER://. Keys are the aliases, and values are the original names or IDs of objects POINTER:// should generate.
+```lua
+local aliases = {}
+for k, v in pairs(aliases) do
+    Cryptid.aliases[k] = v
+end
+```
 
 ## Object Types
 Add `pools = {key = true}` to add content to these object pools.
