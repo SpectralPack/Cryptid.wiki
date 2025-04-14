@@ -85,9 +85,13 @@ These tables are created when the game is initialized and can be modified to add
 
 **Cryptid.aliases**: An index of aliases used by POINTER://. Keys are the aliases, and values are the original names or IDs of objects POINTER:// should generate.
 ```lua
-local aliases = {}
-for k, v in pairs(aliases) do
-    Cryptid.aliases[k] = v
+if Cryptid then
+	if Cryptid.aliases then
+		local aliases = {}
+		for k, v in pairs(aliases) do
+			Cryptid.aliases[k] = v
+		end
+	end
 end
 ```
 
